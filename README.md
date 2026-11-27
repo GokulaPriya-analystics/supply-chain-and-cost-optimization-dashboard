@@ -10,7 +10,7 @@ Using a dataset of 100 products (SKUs), I built this interactive dashboard in **
 2. Where are we spending the most on shipping and transport?
 3. Which products are about to run out of stock?
 
-🔗 **[Click here to view the Live Dashboard in Google Sheets]((https://docs.google.com/spreadsheets/d/1GhPzm9Cl6r5HMIIkWZO0820-Csv8o0yXx_mUmqvUnKE/edit?usp=sharing))**  
+🔗 **[Click here to view the Live Dashboard in Google Sheets](https://docs.google.com/spreadsheets/d/1GhPzm9Cl6r5HMIIkWZO0820-Csv8o0yXx_mUmqvUnKE/edit?usp=sharing)**  
 *(Note: The file is set to View-Only. If you want to test the filter buttons at the top, just click **File > Make a copy** in your own Google Drive.)*
 
 ---
